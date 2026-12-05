@@ -1,0 +1,10 @@
+# Stop GitHub rendering binary assets as text, and keep them out of diffs.
+*.woff2 binary -diff -text
+*.mp3   binary -diff -text
+
+# Recorded study answers: data, not hand-written source.
+maqasid/recorded/*.json linguist-generated=true
+
+# Keep shell launchers with the line endings their platform needs.
+*.bat      text eol=crlf
+*.command  text eol=lf
