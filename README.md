@@ -103,7 +103,7 @@ On [render.com](https://render.com): **New → Blueprint → choose this reposit
 | `app.py` | The web server. Four routes: the page, config, filter, ask. |
 | `maqasid/core.py` | The prompt, the filter calls, the scoring, the daily counter. Same prompt and answer format as the study's `stage1/study_common.py`. |
 | `maqasid/filter/` | `filter.py`, `places.csv`, `categories.csv`, `rules_frozen.txt`, copied unchanged from the study's `accessibility_filter_v7_4`. |
-| `maqasid/interests.csv` | The six interests a visitor can pick, worded exactly as in the study. |
+| `maqasid/interests.csv` | The five interests a visitor can pick, worded exactly as in the study. |
 | `maqasid/recorded/study_answers.json` | The 1,000 answers from groups A, B, C and D, used when there is no key. |
 | `static/index.html` | The demo page. One file, no build step. |
 | `listen/` | The accessible poster page and its recorded reading. Deployed separately. |
